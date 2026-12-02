@@ -1,0 +1,462 @@
+
+/* ==========================================
+   CONFIGURAÇÕES GERAIS
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: Georgia, serif;
+    background: transparent !important;
+}
+
+body {
+    position: relative;
+    isolation: isolate;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* ==========================================
+   CÂMARA NATURAL — 100%
+========================================== */
+
+body > video {
+    position: absolute;
+
+    z-index: 0 !important;
+
+    display: block !important;
+
+    visibility: visible !important;
+
+    opacity: 1 !important;
+
+    filter: none !important;
+
+    backdrop-filter: none !important;
+
+    pointer-events: none !important;
+}
+
+
+/* ==========================================
+   CENA MINDAR
+========================================== */
+
+a-scene {
+    position: absolute !important;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    background: transparent !important;
+
+    z-index: 1 !important;
+}
+
+a-scene canvas {
+    background: transparent !important;
+}
+
+
+/* ==========================================
+   ECRÃS INICIAL, CARREGAMENTO E ERRO
+========================================== */
+
+.ecra {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 1000;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 25px;
+
+    overflow: auto;
+
+    background: radial-gradient(
+        ellipse at center,
+        #510d1b,
+        #23050c
+    );
+
+    color: #e8d3a3;
+}
+
+#erro-ar {
+    z-index: 1001;
+}
+
+.conteudo {
+    width: 100%;
+
+    max-width: 340px;
+
+    text-align: center;
+}
+
+.conteudo h1 {
+    font-size: 30px;
+
+    font-weight: normal;
+
+    margin-bottom: 24px;
+}
+
+.conteudo h2 {
+    font-size: 22px;
+
+    font-weight: normal;
+
+    margin-bottom: 24px;
+}
+
+.conteudo p {
+    font-size: 15px;
+
+    line-height: 1.6;
+
+    margin: 16px 0;
+
+    color: #d8c3a2;
+}
+
+.conteudo .nota {
+    font-size: 12px;
+}
+
+
+/* ==========================================
+   BOTÕES
+========================================== */
+
+.conteudo button {
+    width: 100%;
+
+    padding: 15px 20px;
+
+    margin: 24px 0 12px;
+
+    background: #510d1b;
+
+    color: #e8d3a3;
+
+    border: 1px solid #d6b478;
+
+    border-radius: 6px;
+
+    font-family: Georgia, serif;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    touch-action: manipulation;
+}
+
+.conteudo button:disabled {
+    opacity: 0.5;
+
+    cursor: default;
+}
+
+.regresso {
+    display: inline-block;
+
+    margin-top: 12px;
+
+    color: #d8c3a2;
+
+    text-decoration: none;
+
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   CÍRCULO DE CARREGAMENTO
+========================================== */
+
+.circulo-carregamento {
+    position: relative;
+
+    width: 135px;
+
+    height: 135px;
+
+    margin: 0 auto 30px;
+}
+
+.circulo-carregamento svg {
+    width: 100%;
+
+    height: 100%;
+
+    transform: rotate(-90deg);
+}
+
+.circulo-fundo {
+    fill: none;
+
+    stroke: rgba(232, 211, 163, 0.15);
+
+    stroke-width: 2;
+}
+
+#circulo-progresso {
+    fill: none;
+
+    stroke: #d6b478;
+
+    stroke-width: 2.5;
+
+    stroke-linecap: round;
+
+    stroke-dasharray: 326.7256;
+
+    stroke-dashoffset: 326.7256;
+
+    transition: stroke-dashoffset 0.3s ease;
+}
+
+#percentagem {
+    position: absolute;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    font-size: 28px;
+}
+
+
+/* ==========================================
+   BARRA DE CARREGAMENTO
+========================================== */
+
+.barra-carregamento {
+    width: 100%;
+
+    height: 3px;
+
+    background: rgba(232, 211, 163, 0.15);
+
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+#barra-progresso {
+    width: 0;
+
+    height: 100%;
+
+    background: #d6b478;
+
+    border-radius: 10px;
+
+    transition: width 0.3s ease;
+}
+
+
+/* ==========================================
+   SÍMBOLO DE ERRO
+========================================== */
+
+.simbolo-erro {
+    width: 90px;
+
+    height: 90px;
+
+    margin: 0 auto 25px;
+
+    display: grid;
+
+    place-items: center;
+
+    border: 1.5px solid #d6b478;
+
+    border-radius: 50%;
+
+    color: #d6b478;
+
+    font-size: 50px;
+}
+
+
+/* ==========================================
+   INTERFACE DA REALIDADE AUMENTADA
+========================================== */
+
+#interface-ar {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 10;
+
+    pointer-events: none;
+
+    background: transparent !important;
+
+    backdrop-filter: none !important;
+}
+
+#interface-ar::before,
+#interface-ar::after {
+    display: none !important;
+}
+
+
+/* ==========================================
+   BOTÃO VOLTAR
+========================================== */
+
+.voltar {
+    position: absolute;
+
+    top: max(16px, env(safe-area-inset-top));
+
+    left: 16px;
+
+    padding: 10px 15px;
+
+    background: rgba(81, 12, 25, 0.90);
+
+    color: #e8d3a3;
+
+    border: 1px solid #c2a36b;
+
+    border-radius: 6px;
+
+    font-size: 13px;
+
+    text-decoration: none;
+
+    pointer-events: auto;
+}
+
+
+/* ==========================================
+   INSTRUÇÕES
+========================================== */
+
+.instrucoes {
+    position: absolute;
+
+    left: 50%;
+
+    bottom: max(20px, env(safe-area-inset-bottom));
+
+    transform: translateX(-50%);
+
+    width: 88%;
+
+    max-width: 360px;
+
+    padding: 15px 18px;
+
+    background: rgba(52, 7, 16, 0.85);
+
+    border: 1px solid #c2a36b;
+
+    border-radius: 8px;
+
+    text-align: center;
+
+    color: #ead9b5;
+
+    transition: opacity 0.3s ease;
+}
+
+.instrucoes h1 {
+    font-size: 20px;
+
+    font-weight: normal;
+
+    margin-bottom: 8px;
+}
+
+.instrucoes p {
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+body.alvo-encontrado .instrucoes {
+    opacity: 0;
+}
+
+
+/* ==========================================
+   ECRÃ INTEIRO
+========================================== */
+
+.a-enter-vr,
+.a-enter-ar,
+.a-enter-vr-button,
+.a-enter-ar-button {
+    display: none !important;
+}
+
+
+/* ==========================================
+   OTIMIZAÇÃO PARA TELEMÓVEL
+========================================== */
+
+@media (max-width: 600px) {
+
+    .voltar {
+        font-size: 12px;
+
+        padding: 9px 12px;
+    }
+
+    .instrucoes {
+        padding: 12px 15px;
+    }
+
+    .instrucoes h1 {
+        font-size: 18px;
+    }
+
+    .instrucoes p {
+        font-size: 12px;
+    }
+
+    .conteudo h1 {
+        font-size: 27px;
+    }
+
+    .conteudo h2 {
+        font-size: 20px;
+    }
+
+    .conteudo p {
+        font-size: 14px;
+    }
+
+}
