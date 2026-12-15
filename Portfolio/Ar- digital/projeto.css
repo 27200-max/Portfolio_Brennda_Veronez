@@ -1995,3 +1995,13 @@ button:focus-visible {
     padding-top: 0.25em;
     text-indent: 0.9em;
 }
+
+/* Formatação dos textos da seção Reflexão */
+
+#reflexao p {
+    text-align: justify;
+}
+
+#reflexao p + h3 {
+    margin-top: 32px;
+}
