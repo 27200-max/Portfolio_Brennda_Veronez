@@ -193,10 +193,10 @@ visual do portfólio e a animação digital.
 
 ### Trilha sonora
 
-- Título: A completar.
-- Autor: A completar.
-- Link original: A completar.
-- Licença de utilização: A completar.
+- Título: Fairy Dust Magical Chime
+- Autor: Emand_Edroff
+- Link original: https://pixabay.com/sound-effects/musical-fairy-dust-magical-chime-576279/
+- Licença de utilização: Pixabay Content License
 
 ## Acesso à experiência
 

@@ -732,7 +732,7 @@ button:focus-visible {
 
     width: 100%;
     min-height: 260px;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: auto;
     padding: 30px;
 
     background-color: var(--preto);

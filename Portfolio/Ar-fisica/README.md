@@ -81,14 +81,14 @@ adequadas de iluminação.
 | Resolução do vídeo AR | 1196 × 418 pixels |
 | Resolução da composição | 598 × 418 pixels |
 | Resolução da máscara | 598 × 418 pixels |
-| Duração | 4 segundos |
-| Total de quadros | 100 |
+| Duração | 13,25 segundos |
+| Total de quadros | 300 (3 ciclos de 100) |
 | FPS nominais | 25 FPS |
-| Tamanho do vídeo AR | 627,32 kB |
-| Tamanho da versão sem câmera | 550,01 kB |
+| Tamanho do vídeo AR | 1.907,14 kB |
+| Tamanho da versão sem câmera | 1.675,21 kB |
 | Áudio | AAC — Estéreo |
 | Frequência de amostragem | 48 kHz |
-| Taxa de bits do áudio | 192,8 kbps |
+| Taxa de bits do áudio | 192,0 kbps |
 
 ## Configuração do reconhecimento
 
@@ -226,10 +226,10 @@ reforça a sensação de surpresa e descoberta.
 
 ### Trilha sonora e efeitos sonoros
 
-- Títulos: A completar.
-- Autores: A completar.
-- Links originais: A completar.
-- Licenças de utilização: A completar.
+- Título: Fairy Dust Magical Chime
+- Autor: Emand_Edroff
+- Link original: https://pixabay.com/sound-effects/musical-fairy-dust-magical-chime-576279/
+- Licença de utilização: Pixabay Content License
 
 ## Acesso à experiência
 
