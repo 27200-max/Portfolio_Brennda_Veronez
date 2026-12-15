@@ -1434,6 +1434,6 @@ main {
 
 @media (min-width: 721px) {
     #titulo-ar {
-        transform: translateY(10px);
+        transform: translateY(15px);
     }
 }
