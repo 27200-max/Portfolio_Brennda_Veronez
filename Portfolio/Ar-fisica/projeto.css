@@ -2464,3 +2464,10 @@ button:focus-visible {
         transform: none;
     }
 }
+/* Centralização dos números nas etiquetas */
+
+.numero-passo,
+.numero-etapa {
+    padding-top: 0.25em;
+    text-indent: 0.9em;
+}
