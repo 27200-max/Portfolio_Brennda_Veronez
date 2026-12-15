@@ -1429,3 +1429,11 @@ main {
 .secao-sobre-mim .retrato {
     transform: scale(0.85) rotate(-6deg);
 }
+
+/* Ajuste do título Experiências AR */
+
+@media (min-width: 721px) {
+    #titulo-ar {
+        transform: translateY(10px);
+    }
+}
