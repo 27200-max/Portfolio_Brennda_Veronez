@@ -85,8 +85,8 @@ responsividade, legibilidade, reconhecimento dos marcadores
 e reprodução audiovisual.
 
 Os testes utilizaram o Google Chrome no notebook Lenovo LOQ-E com Windows
-e no Samsung A36 com Android. A experiência A usa a webcam do notebook.
-A experiência B usa a câmera traseira do celular.
+e no Samsung A36 com Android. A experiência B usa a câmera traseira do celular.
+A experiência A usa a webcam do notebook.
 
 Os resultados técnicos encontram-se documentados nos
 respectivos projetos de realidade aumentada.
@@ -111,8 +111,8 @@ respectivos projetos de realidade aumentada.
 
 ## Documentação das experiências
 
-- [Postal Encantado, uso e medições](../Ar-fisica/README.md)
 - [Envelope de Segredos, uso e medições](../Ar-%20digital/README.md)
+- [Postal Encantado, uso e medições](../Ar-fisica/README.md)
 - [Guia geral e arquivos de entrega](../../README.md)
 
 ## Acesso ao portfólio
