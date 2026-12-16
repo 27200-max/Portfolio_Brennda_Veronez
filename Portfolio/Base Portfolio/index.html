@@ -7,8 +7,8 @@
 
     <title>Brennda Veronez | Portfólio</title>
 
-    <link rel="stylesheet" href="./style.css?v=1">
-    <script src="./script.js?v=1" defer></script>
+    <link rel="stylesheet" href="./style.css?v=2">
+    <script src="./script.js?v=2" defer></script>
 </head>
 
 <body>
@@ -108,11 +108,16 @@
                         <h3>Experiência AR Digital</h3>
 
                         <p>
-                            Abra a experiência pelo celular e aponte a câmera
-                            para o selo dourado exibido na tela do computador.
+                            Abra a experiência no celular<span class="so-computador"> pelo QR Code</span>
+                            e aponte a câmera para o selo dourado na tela do computador.
                         </p>
 
-                        <div class="ar-acoes">
+                        <div class="ar-acoes acoes-digitais">
+                            <a class="qr-digital" href="../Ar-%20digital/ar.html?v=65"
+                               aria-label="Abrir a AR digital pelo QR Code">
+                                <img src="imagens/qr-ar-digital.svg" width="114" height="114"
+                                     alt="QR Code para abrir a câmera no celular">
+                            </a>
                             <a class="ar-botao" href="../Ar-%20digital/ar.html?v=65">
                                 <span aria-hidden="true">✦</span>
                                 Iniciar experiência
@@ -196,9 +201,12 @@
                  src="imagens/fundo-sobre-mim.png"
                  alt="" loading="lazy">
 
-            <img class="imagem-sobreposta retrato"
-                 src="imagens/foto-brennda.png"
-                 alt="Retrato de Brennda" loading="lazy">
+            <picture class="foto-apresentacao">
+                <source type="image/webp" srcset="imagens/foto-brennda.webp">
+                <img class="imagem-sobreposta retrato"
+                     src="imagens/foto-brennda.png" width="3366" height="3387"
+                     alt="Retrato de Brennda" loading="lazy">
+            </picture>
 
             <article class="caixa-visual quadro-apresentacao">
 
@@ -215,7 +223,7 @@
                         Meu nome é Brennda Veronez, tenho 23 anos,
                         sou brasileira e moro em Portugal.<br>
                         Sou formada em Administração e atualmente
-                        curso o CTESP Design Multimédia e Audiovisuais.
+                        curso o CTeSP em Design Multimédia e Audiovisuais.
                     </p>
 
                     <p>
@@ -402,6 +410,11 @@
                         <span>PinkPantheress</span>
                     </h2>
 
+                    <button type="button" class="abrir-obra" hidden
+                            aria-label="Sobre o trabalho PinkPantheress" title="Sobre o trabalho"
+                            aria-haspopup="dialog" aria-controls="obra-cartazes">
+                        <span aria-hidden="true">+</span>
+                    </button>
                 </article>
             </section>
 
@@ -425,6 +438,11 @@
                         <span>Vetorial Realista<br>Lava Lamp</span>
                     </h2>
 
+                    <button type="button" class="abrir-obra" hidden
+                            aria-label="Sobre o trabalho Lava Lamp" title="Sobre o trabalho"
+                            aria-haspopup="dialog" aria-controls="obra-lampada">
+                        <span aria-hidden="true">+</span>
+                    </button>
                 </article>
             </section>
 
@@ -451,6 +469,11 @@
                         <span>Design de<br>Personagem</span>
                     </h2>
 
+                    <button type="button" class="abrir-obra" hidden
+                            aria-label="Sobre o trabalho Design de personagem" title="Sobre o trabalho"
+                            aria-haspopup="dialog" aria-controls="obra-personagens">
+                        <span aria-hidden="true">+</span>
+                    </button>
                 </article>
             </section>
 
@@ -473,11 +496,64 @@
                         <span>Cenário</span>
                     </h2>
 
+                    <button type="button" class="abrir-obra" hidden
+                            aria-label="Sobre o trabalho Cenário de floresta" title="Sobre o trabalho"
+                            aria-haspopup="dialog" aria-controls="obra-cenario">
+                        <span aria-hidden="true">+</span>
+                    </button>
                 </article>
             </section>
 
         </div>
 
     </main>
+
+    <dialog class="ficha-obra" id="obra-cartazes" aria-labelledby="obra-cartazes-nome">
+        <div class="obra-interior">
+            <img src="imagens/poster-pinkpantheress.png" alt="Pôster com retratos e recortes de jornal" loading="lazy">
+            <div>
+                <p class="obra-tipo">Pôster, cartaz e flyer</p>
+                <h2 id="obra-cartazes-nome">PinkPantheress</h2>
+                <p>No pôster, usei uma sequência de fotos para destacar a artista e criar ritmo. No flyer, mantive os recortes de jornal e a combinação de azul e vermelho para organizar a biografia e as curiosidades.</p>
+                <form method="dialog"><button type="submit">Fechar</button></form>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="ficha-obra" id="obra-lampada" aria-labelledby="obra-lampada-nome">
+        <div class="obra-interior">
+            <img src="imagens/ilustracao-lampada.png" alt="Luminária de lava sobre um fundo em tons de pêssego" loading="lazy">
+            <div>
+                <p class="obra-tipo">Ilustração vetorial</p>
+                <h2 id="obra-lampada-nome">Lava Lamp</h2>
+                <p>Para dar volume à luminária, combinei reflexos claros e escuros nas peças de metal. No vidro, sobrepus tons de vermelho e violeta para sugerir a transparência e o movimento da lava.</p>
+                <form method="dialog"><button type="submit">Fechar</button></form>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="ficha-obra" id="obra-personagens" aria-labelledby="obra-personagens-nome">
+        <div class="obra-interior">
+            <img src="imagens/personagem-preto-branco.png" alt="Personagem em preto e branco diante de um círculo vermelho" loading="lazy">
+            <div>
+                <p class="obra-tipo">Ilustração digital</p>
+                <h2 id="obra-personagens-nome">Design de personagem</h2>
+                <p>Explorei a expressão da personagem nos estudos do rosto e dos olhos. Na segunda ilustração, usei o contraste entre o preto e o branco e um círculo vermelho para destacar a silhueta.</p>
+                <form method="dialog"><button type="submit">Fechar</button></form>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="ficha-obra" id="obra-cenario" aria-labelledby="obra-cenario-nome">
+        <div class="obra-interior">
+            <img src="imagens/cenario-floresta.png" alt="Paisagem com árvores, lago e montanhas ao pôr do sol" loading="lazy">
+            <div>
+                <p class="obra-tipo">Ilustração digital</p>
+                <h2 id="obra-cenario-nome">Cenário de floresta</h2>
+                <p>Usei as árvores em primeiro plano para emoldurar a paisagem. Os verdes mais escuros nas bordas e a luz ao fundo conduzem o olhar pelo lago até as montanhas.</p>
+                <form method="dialog"><button type="submit">Fechar</button></form>
+            </div>
+        </div>
+    </dialog>
 </body>
 </html>

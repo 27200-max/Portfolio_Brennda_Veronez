@@ -164,3 +164,19 @@ if ('ResizeObserver' in window && menu) {
 
     observador.observe(menu);
 }
+
+/* Descrições opcionais. O navegador também trata Esc e o retorno do foco. */
+for (const botao of document.querySelectorAll('.abrir-obra')) {
+    const ficha = document.getElementById(botao.getAttribute('aria-controls'));
+    if (!ficha || typeof ficha.showModal !== 'function') continue;
+    botao.hidden = false;
+    botao.addEventListener('click', () => ficha.showModal());
+    ficha.addEventListener('click', evento => {
+        if (evento.target !== ficha) return;
+        const caixa = ficha.getBoundingClientRect();
+        if (evento.clientX < caixa.left || evento.clientX > caixa.right ||
+            evento.clientY < caixa.top || evento.clientY > caixa.bottom) {
+            ficha.close();
+        }
+    });
+}

@@ -1,4 +1,3 @@
-
 # Envelope de Segredos — AR Digital
 
 ## Identificação
@@ -27,7 +26,7 @@ e a câmera do celular.
 
 1. Abra o portfólio no computador.
 2. Localize o selo dourado.
-3. Abra a experiência AR Digital no celular.
+3. Leia o QR Code no computador com o celular ou abra a página da AR Digital no celular.
 4. Inicie a experiência e autorize o acesso à câmera.
 5. Aponte a câmera para o selo apresentado na tela.
 6. Aguarde o reconhecimento e a reprodução da animação.
@@ -75,9 +74,9 @@ e a câmera do celular.
 | FPS nominais | 20 FPS |
 | Tamanho do vídeo AR | 1,92 MB |
 | Resolução da versão sem câmera | 880 × 1000 pixels |
-| Tamanho da versão sem câmera | 1,30 MB |
+| Tamanho da versão sem câmera | 1,37 MB |
 | Áudio | Estéreo — 48 kHz |
-| Taxa de bits do áudio | Aproximadamente 196 kbps |
+| Taxa de bits do áudio | Aproximadamente 192 kbps |
 
 ## Configuração do reconhecimento
 
@@ -97,14 +96,12 @@ do dispositivo e do navegador.
 
 ## Testes realizados
 
-Os testes foram realizados em celulares Android e,
-complementarmente, em um computador Windows,
-utilizando o Google Chrome.
+O teste móvel utilizou um Samsung A36 com Android.
+O teste complementar de carregamento utilizou um notebook Lenovo LOQ-E
+com Windows. O navegador foi o Google Chrome nos dois dispositivos.
 
 O reconhecimento do marcador, a reprodução da animação
 e a reprodução sonora foram confirmados.
-
-Os modelos específicos dos equipamentos não foram registrados.
 
 ## Resultados de desempenho
 
@@ -146,15 +143,13 @@ O indicador Finish inclui o intervalo global dos pedidos
 de rede e o período de interação necessário para iniciar
 a experiência, não representando o tempo de reconhecimento.
 
-## O que a experiência ganha ao estar ancorada no marcador
-## que não ganharia em um vídeo convencional?
+## O que o selo do portfólio acrescenta em relação a um vídeo convencional?
 
-O selo dourado deixa de ser apenas um elemento decorativo
-e passa a funcionar como uma chave de acesso a um conteúdo
-oculto.
-
-Ao contrário de um vídeo convencional, a descoberta depende
-da participação do visitante e do reconhecimento do marcador.
+O selo dourado permanece na tela do computador. Ao apontar o celular
+para ele, o visitante decide quando abrir o envelope e descobre a
+carta, os desenhos e o som no segundo aparelho. A animação acompanha
+o selo e para quando ele sai do enquadramento. Um vídeo comum tocaria
+sem depender desse gesto.
 
 Essa interação reforça os conceitos de mistério, curiosidade
 e surpresa, estabelecendo uma relação entre a identidade

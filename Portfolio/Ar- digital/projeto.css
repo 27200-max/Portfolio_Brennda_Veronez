@@ -2005,3 +2005,22 @@ button:focus-visible {
 #reflexao p + h3 {
     margin-top: 32px;
 }
+
+/* O código abre o leitor no segundo aparelho e deixa o selo visível. */
+.qr-leitor, .instrucao-qr { display: none; }
+@media (min-width: 1001px) {
+    .instrucao-qr { display: inline; }
+    .abrir-no-celular {
+        flex-direction: row;
+        align-items: center;
+        gap: clamp(14px, 2vw, 26px);
+    }
+    .qr-leitor {
+        display: block;
+        flex: 0 0 114px;
+        background-color: #fffaef;
+        border: 1px solid #b78a54;
+    }
+    .qr-leitor img { display: block; width: 114px; height: auto; }
+    .abrir-no-celular .botao-principal { flex: 1 1 0; min-width: 0; }
+}

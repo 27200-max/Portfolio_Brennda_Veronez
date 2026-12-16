@@ -1,4 +1,3 @@
-
 # Postal Encantado — AR Física
 
 ## Identificação
@@ -120,8 +119,8 @@ evitando deformações na composição visual.
 
 ## Testes realizados
 
-Os testes foram realizados em um computador Windows,
-com webcam e navegador Google Chrome.
+Os testes utilizaram a webcam de um notebook Lenovo LOQ-E
+com Windows e o navegador Google Chrome.
 
 As medições de desempenho foram inicialmente realizadas
 com o marcador apresentado em uma tela.
@@ -129,9 +128,11 @@ com o marcador apresentado em uma tela.
 O funcionamento com o cartão físico impresso também
 foi testado e confirmado.
 
-O modelo específico do computador não foi registrado.
-
 ## Resultados de desempenho
+
+O diagnóstico abaixo registra um ciclo visual de 100 quadros
+na versão de teste. Na versão final, o vídeo contém três ciclos
+e a faixa sonora tem 13,25 segundos.
 
 | Indicador | Teste 1 | Teste 2 |
 |---|---|---|
@@ -146,6 +147,9 @@ No segundo teste, a taxa de reprodução observada
 correspondeu a 99,2% da taxa nominal da animação.
 
 ## Resultados de carregamento
+
+Os valores registram a versão de desenvolvimento com bibliotecas externas.
+A pasta de entrega inclui cópias locais das mesmas versões.
 
 Data: 13 de dezembro de 2026.
 
@@ -174,15 +178,12 @@ O indicador Finish corresponde ao intervalo global
 dos pedidos de rede, incluindo o período de interação
 necessário para iniciar a experiência.
 
-## O que a experiência ganha ao estar ancorada no objeto
-## que não ganharia em um vídeo convencional?
+## O que o postal acrescenta em relação a um vídeo convencional?
 
-A realidade aumentada transforma o cartão impresso
-em um elemento ativo da experiência.
-
-Ao contrário de um vídeo convencional, a animação depende
-da presença do objeto físico e da interação do visitante
-com o selo floral.
+Ao virar o postal e mostrar o selo floral à webcam, o visitante vê os
+contatos animados sobre o próprio cartão. A animação acompanha o papel
+e para quando o cartão sai do enquadramento. Um vídeo comum continuaria
+a tocar sem o postal.
 
 O cartão pode ser tocado, guardado, transportado
 e compartilhado, mantendo a possibilidade de revelar

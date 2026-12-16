@@ -1,8 +1,9 @@
 PORTFÓLIO DE BRENNDA VERONEZ — GUIA DE EDIÇÃO
 
 1. COMO ABRIR
-Extraia toda a pasta portfolio. Abra index.html no navegador.
-Mantenha as pastas imagens e fontes junto dos três arquivos de código.
+Mantenha as pastas do projeto juntas. Para testar a câmera, use o site
+publicado em HTTPS ou um servidor local no computador.
+Consulte o README.md da raiz para obter as instruções de teste.
 
 2. PARA QUE SERVE CADA ARQUIVO
 index.html — contém os textos, as imagens e a ordem das secções.
@@ -14,14 +15,14 @@ documentacao/origem-das-imagens.json — relaciona os nomes originais das
 imagens com os nomes atuais. É apenas uma referência; não precisa de editar.
 
 O HTML não contém estilos embutidos. Toda a aparência está no CSS.
-O JavaScript calcula apenas os ajustes automáticos de tamanho e do menu.
+O JavaScript ajusta os textos e o menu e abre as descrições da galeria.
 
 3. COMO ENCONTRAR UMA SECÇÃO
 No editor, pressione Ctrl + F e procure SECÇÃO e o número da parte.
 Os mesmos títulos aparecem no HTML e no CSS:
 
 SECÇÃO 01 · CAPA — caderno, nome, contacto e título.
-SECÇÃO 02 · CARTA — envelope e selo decorativos.
+SECÇÃO 02 · EXPERIÊNCIAS AR — selos, QR Code e acesso aos projetos.
 SECÇÃO 03 · SOBRE MIM — fotografia e biografia.
 SECÇÃO 04 · ESCOLARIDADE — quatro cartões com cursos e datas.
 SECÇÃO 05 · HABILIDADES — etiquetas dos programas.
@@ -51,6 +52,8 @@ Procure a imagem em index.html. Por exemplo:
 
 src="imagens/foto-brennda.png"
 
+No retrato, atualize também o arquivo foto-brennda.webp em srcset.
+O navegador usa a versão WebP quando disponível e o PNG como alternativa.
 Coloque a nova imagem na pasta imagens e atualize o nome em src.
 Evite espaços e acentos nos nomes de arquivos.
 O atributo alt contém uma descrição curta da imagem para acessibilidade.

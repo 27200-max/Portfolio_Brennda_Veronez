@@ -1,4 +1,3 @@
-
 # Portfólio — Brennda Veronez
 
 ## Identificação
@@ -85,8 +84,9 @@ Durante o desenvolvimento foram realizados testes de navegação,
 responsividade, legibilidade, reconhecimento dos marcadores
 e reprodução audiovisual.
 
-As experiências foram testadas em dispositivos Android
-e computadores Windows, utilizando o Google Chrome.
+Os testes utilizaram o Google Chrome no notebook Lenovo LOQ-E com Windows
+e no Samsung A36 com Android. A experiência A usa a webcam do notebook.
+A experiência B usa a câmera traseira do celular.
 
 Os resultados técnicos encontram-se documentados nos
 respectivos projetos de realidade aumentada.
@@ -108,6 +108,12 @@ respectivos projetos de realidade aumentada.
 - MindAR: https://hiukim.github.io/mind-ar-js-doc/
 - A-Frame: https://aframe.io/
 - GitHub Pages: https://pages.github.com/
+
+## Documentação das experiências
+
+- [Postal Encantado, uso e medições](../Ar-fisica/README.md)
+- [Envelope de Segredos, uso e medições](../Ar-%20digital/README.md)
+- [Guia geral e arquivos de entrega](../../README.md)
 
 ## Acesso ao portfólio
 
