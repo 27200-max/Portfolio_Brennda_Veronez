@@ -699,7 +699,7 @@ main {
 }
 
 .texto-formacao {
-    inset: 18% 8% 12% 31%;
+    inset: 18% 12% 12% 27%;
     align-items: center;
     text-align: center;
     font-size: clamp(.72rem, 1.4cqw, 1.65rem);
