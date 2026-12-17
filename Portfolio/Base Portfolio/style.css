@@ -1575,3 +1575,65 @@ main {
     .obra-interior img { max-height: 28vh; }
     .ficha-obra { font-size: .93rem; }
 }
+
+/* Acabamento mobile — capa rente ao menu e fundos sem faixas repetidas.
+   Os fundos originais e a composição desktop permanecem inalterados. */
+@media (max-width: 720px) {
+    .secao-capa {
+        padding-top: 0;
+        align-items: flex-start;
+    }
+
+    /* O papel rasgado mantém o topo e a base proporcionais à largura.
+       A textura central acompanha a altura do conteúdo das experiências. */
+    .ar-editorial {
+        padding-top: max(13%, 56px);
+        padding-bottom: max(19%, 76px);
+    }
+
+    .ar-editorial::before {
+        background: none;
+        border-image: url('imagens/Papel%20Borgonha%20Rasgado%20e%20Amarrotado.png')
+                      150 0 170 0 fill / 12vw 0 14vw 0 stretch;
+    }
+
+    /* Sobre mim: uma composição de recortes em cada extremidade,
+       com textura de papel contínua no intervalo. */
+    .secao-sobre-mim::before {
+        background-image: url('imagens/mobile/sobre-topo.webp'),
+                          url('imagens/mobile/sobre-base.webp'),
+                          url('imagens/mobile/textura-sobre.webp');
+        background-position: center top, center bottom, center top;
+        background-size: 100% auto, 100% auto, 29.87vw 29.87vw;
+        background-repeat: no-repeat, no-repeat, repeat;
+    }
+
+    /* A formação mantém o papel quadriculado, mas os recortes e as
+       faixas vinho aparecem apenas no início e no fim do conjunto. */
+    .secao-escolaridade::before {
+        background-image: url('imagens/mobile/formacao-topo.webp'),
+                          url('imagens/mobile/grelha-formacao.webp');
+        background-position: center top, left top;
+        background-size: 100% auto, 2.62vw 2.62vw;
+        background-repeat: no-repeat, repeat;
+    }
+
+    .secao-habilidades::before {
+        background-image: url('imagens/mobile/formacao-base.webp'),
+                          url('imagens/mobile/grelha-formacao.webp');
+        background-position: center bottom, left top;
+        background-size: 100% auto, 2.62vw 2.62vw;
+        background-repeat: no-repeat, repeat;
+    }
+
+    /* Galeria: as partituras, jornais e flores aparecem uma única vez. */
+    .sequencia-galeria::before {
+        background-image: url('imagens/mobile/galeria-topo.webp'),
+                          url('imagens/mobile/galeria-centro.webp'),
+                          url('imagens/mobile/galeria-base.webp'),
+                          url('imagens/mobile/grelha-galeria.webp');
+        background-position: center top, center center, center bottom, left top;
+        background-size: 100% auto, 100% auto, 100% auto, 4.745vw 2.847vw;
+        background-repeat: no-repeat, no-repeat, no-repeat, repeat;
+    }
+}
