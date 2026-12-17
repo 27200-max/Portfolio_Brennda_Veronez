@@ -78,6 +78,25 @@ uma composição animada ao cartão.
 - Manutenção de uma identidade visual coerente.
 - Publicação através do GitHub Pages.
 
+### Otimização da versão mobile
+
+Após os testes de visualização no Samsung A36, foram realizados
+ajustes específicos para telas de até 720 px:
+
+- Remoção do espaçamento superior de 15 px, permitindo que o caderno
+  da capa fique rente ao menu, sem alterar suas proporções.
+- Ajuste do fundo das experiências AR para manter os botões dentro
+  dos limites do papel vermelho.
+- Continuidade dos fundos decorativos nas seções Sobre mim,
+  Escolaridade, Habilidades e Trabalhos, evitando a repetição
+  das faixas horizontais.
+- Adaptação dos recortes e texturas para telas menores.
+
+As alterações preservam a composição desktop, a identidade visual
+e o código das experiências AR. A autora confirmou a melhoria
+visual após a publicação e a nova visualização no celular.
+Não foram realizadas novas medições quantitativas de desempenho.
+
 ## Testes
 
 Durante o desenvolvimento foram realizados testes de navegação,
